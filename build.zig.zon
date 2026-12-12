@@ -1,0 +1,11 @@
+.{
+    .name = .backlight,
+    .fingerprint = 0xfd881fa2cf8866f8,
+    .version = "0.1.0",
+    .minimum_zig_version = "0.17.0",
+    .dependencies = .{
+        .display = .{ .path = "../display" },
+        .logind = .{ .path = "../logind" },
+    },
+    .paths = .{ "build.zig", "build.zig.zon", "src", "README.md" },
+}
